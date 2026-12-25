@@ -6,7 +6,6 @@
 - 💼 **Experience**: ByteDance · Bosch · Tesla · Greentown China · CRCC
 - 🛠️ **Building**: Rust CLI tools, fitness/health data utilities, and AI Agent workflows
 - 📍 **Based in**: Sydney, Australia
-- 📞 Telegram: [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/clin0495)
 
 ---
 
@@ -46,3 +45,9 @@
     <img alt="Chen-Lim's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Chen-Lim&show_icons=true&theme=default&hide_border=true" />
   </picture>
 </p>
+
+---
+
+### 📫 Connect
+
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/clin0495)
