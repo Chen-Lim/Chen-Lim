@@ -4,9 +4,23 @@
 
 - 🎓 **M.Sc. Student** at The University of Sydney — *Project Management*
 - 💼 **Experience**: ByteDance · Bosch · Tesla · Greentown China · CRCC
-- 🚀 Built [uniTimetable](https://github.com/Chen-Lim/uniTimetable) — USYD timetable → `.ics` converter
+- 🛠️ **Building**: Rust CLI tools, fitness/health data utilities, and AI Agent workflows
 - 📍 **Based in**: Sydney, Australia
 - 📞 Telegram: [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/clin0495)
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**uniTimetable**](https://github.com/Chen-Lim/uniTimetable) | Convert USYD timetables into standard `.ics` calendar files | `Rust` |
+| [**fit-sdk-rust**](https://github.com/Chen-Lim/fit-sdk-rust) | Rust SDK (and [CLI](https://github.com/Chen-Lim/fit-editor-rust)) for reading & editing `.fit` fitness files | `Rust` |
+| [**Apple-Health-Resonator-CLI**](https://github.com/Chen-Lim/Apple-Health-Resonator-CLI) | High-performance CLI for parsing and analyzing Apple Health data | `Rust` |
+| [**EventCreator**](https://github.com/Chen-Lim/EventCreator) | CLI tool built for AI Agents to generate standard `.ics` events | `Rust` |
+| [**dsh-app-server-rpc**](https://github.com/Chen-Lim/dsh-app-server-rpc) | Standard JSON-RPC 2.0 App Server plugin for DeepSeek Harness | `TypeScript` |
+
+---
 
 <!-- Tech Stack -->
 ![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
