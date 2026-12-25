@@ -35,4 +35,14 @@
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-![](https://github-readme-stats.vercel.app/api?username=Chen-Lim&show_icons=true&theme=ambient_gradient)
+---
+
+### 📊 GitHub Stats
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Chen-Lim&show_icons=true&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Chen-Lim&show_icons=true&theme=default&hide_border=true" />
+    <img alt="Chen-Lim's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Chen-Lim&show_icons=true&theme=default&hide_border=true" />
+  </picture>
+</p>
