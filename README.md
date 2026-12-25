@@ -1,10 +1,11 @@
-# Hi there 👋
+# Hi there, I'm Chen Lin 👋
 
-I'm an **AI-Native Marketer & Builder** — bridging product, data, and growth.  
+**AI-Native Marketer & Builder** — bridging product, data, and growth.
 
-- 🪪 **M.Sc. Student** at The University of Sydney — **Project Management** 
-- 💼 Ex **Bosch · Tesla · Greentown China · Crcc**
-- 🚀 Built [UniTimatable](https://github.com/Chen-Lim/UniTimatable) — USYD timetable → .ics converter
+- 🎓 **M.Sc. Student** at The University of Sydney — *Project Management*
+- 💼 **Experience**: ByteDance · Bosch · Tesla · Greentown China · CRCC
+- 🚀 Built [uniTimetable](https://github.com/Chen-Lim/uniTimetable) — USYD timetable → `.ics` converter
+- 📍 **Based in**: Sydney, Australia
 - 📞 Telegram: [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/clin0495)
 
 <!-- Tech Stack -->
